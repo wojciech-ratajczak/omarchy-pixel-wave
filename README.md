@@ -3,11 +3,7 @@
 A pixel-block sound visualizer for the [Omarchy](https://omarchy.org) bar. It reacts to whatever is playing and rests as a flat line of dots when it's quiet.
 
 > [!IMPORTANT]
-> **YOU NEED CAVA for it to work.** The default spectrum view runs [cava](https://github.com/karlstav/cava), and without it the widget just sits flat. Install it before adding the plugin:
->
-> ```bash
-> sudo pacman -S cava
-> ```
+> **YOU NEED CAVA for it to work.** The default spectrum view runs [cava](https://github.com/karlstav/cava), and without it the widget just sits flat. Install the `cava` package from the Arch `extra` repository before adding the plugin.
 
 ![Pixel Wave styles](preview.png)
 
@@ -20,15 +16,14 @@ A pixel-block sound visualizer for the [Omarchy](https://omarchy.org) bar. It re
 ## Requirements
 
 - Omarchy with the Quickshell-based Omarchy shell (shell plugins)
-- **`cava`** (required), from the Arch `extra` repository: `sudo pacman -S cava`. The default spectrum view needs it. Only the loudness view (middle-click) works without it.
+- **`cava`** (required): install the `cava` package from the Arch `extra` repository. The default spectrum view needs it. Only the loudness view (middle-click) works without it.
 - Optional: Voxtype for mic mode. Without it, mic mode stays off.
 
 ## Install
 
-Install cava first, then the plugin:
+Install the `cava` package first, then the plugin:
 
 ```bash
-sudo pacman -S cava
 omarchy plugin add https://github.com/wojciech-ratajczak/omarchy-pixel-wave --enable
 ```
 

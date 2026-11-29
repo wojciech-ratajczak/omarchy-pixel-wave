@@ -2,7 +2,7 @@
 
 ## 1.2.1
 
-- **You need cava for Pixel Wave to work.** The marketplace description and the README now say so up front: install it with `sudo pacman -S cava` before adding the plugin. Without it the default spectrum view stays flat.
+- **You need cava for Pixel Wave to work.** The marketplace description and the README now say so up front: install the `cava` package from the Arch `extra` repository before adding the plugin. Without it the default spectrum view stays flat.
 
 ## 1.2.0
 
