@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- **You need cava for Pixel Wave to work.** The marketplace description and the README now say so up front: install it with `sudo pacman -S cava` before adding the plugin. Without it the default spectrum view stays flat.
+
 ## 1.2.0
 
 - New styles: **peaks** (an equalizer whose peak caps hold for a moment and then fall back slowly), **drip** (bars hanging down from the top), **flame** (bars that fade out at their tips) and **pulse** (a glow in the middle that grows with the overall volume). Like the others, each rests as a visible line when it's quiet.
